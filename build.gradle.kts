@@ -101,7 +101,7 @@ subprojects {
             name.set("MobShield $artifactId")
             description.set("MobShield mobile RASP library: $artifactId")
             inceptionYear.set("2025")
-            url.set("https://github.com/Inforaam/MobShield-Android")
+            url.set("https://github.com/nandee-ai/MobShield-Android")
             licenses {
                 license {
                     name.set("Apache License, Version 2.0")
@@ -111,15 +111,15 @@ subprojects {
             }
             developers {
                 developer {
-                    id.set("inforaam")
+                    id.set("nandee-ai")
                     name.set("MobShield Contributors")
-                    url.set("https://github.com/Inforaam")
+                    url.set("https://github.com/nandee-ai")
                 }
             }
             scm {
-                connection.set("scm:git:git://github.com/Inforaam/MobShield-Android.git")
-                developerConnection.set("scm:git:ssh://git@github.com/Inforaam/MobShield-Android.git")
-                url.set("https://github.com/Inforaam/MobShield-Android/tree/main")
+                connection.set("scm:git:git://github.com/nandee-ai/MobShield-Android.git")
+                developerConnection.set("scm:git:ssh://git@github.com/nandee-ai/MobShield-Android.git")
+                url.set("https://github.com/nandee-ai/MobShield-Android/tree/main")
             }
         }
 
