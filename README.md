@@ -2,7 +2,7 @@
 
 Open-source mobile app hardening for Android: modular RASP detectors, signal aggregation, and server-verifiable reports.
 
-[![Android CI](https://github.com/Inforaam/MobShield-Android/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Inforaam/MobShield-Android/actions/workflows/android-ci.yml)
+[![Android CI](https://github.com/nandee-ai/MobShield-Android/actions/workflows/android-ci.yml/badge.svg)](https://github.com/nandee-ai/MobShield-Android/actions/workflows/android-ci.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.inforaam/mobshield-core)](https://central.sonatype.com/artifact/io.github.inforaam/mobshield-core)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 ![minSdk: 24](https://img.shields.io/badge/minSdk-24-lightgrey.svg)
@@ -60,7 +60,7 @@ MobShield raises the cost of an attack. Like any client-side protection, it can'
 | Emulator / automation / ADB | ✅ | ✅ | ❌ |
 | Signature / repackaging integrity | ✅ | ✅ | ❌ |
 | Backend-verifiable report | ✅ Key Attestation or Play Integrity, your own server | AppiCrypt (commercial plan) | ❌ |
-| Platforms | Android + [iOS](https://github.com/Inforaam/MobShield-iOS) | Android, iOS, Flutter, RN, Cordova, Capacitor | Android |
+| Platforms | Android + [iOS](https://github.com/nandee-ai/MobShield-iOS) | Android, iOS, Flutter, RN, Cordova, Capacitor | Android |
 
 freeRASP is ahead on cross-platform framework support and a few extra checks, such as installation source and screen capture. If you need those today, it's a good choice. *Comparison based on each project's public README as of October 2026. Corrections are welcome via PR.*
 
@@ -117,11 +117,11 @@ maven { url = uri("https://jitpack.io") }
 
 // build.gradle.kts
 dependencies {
-    implementation("com.github.Inforaam:MobShield-Android:1.0.8")
+    implementation("com.github.Inforaam:MobShield-Android:1.0.10")
 }
 ```
 
-JitPack builds from git tags, so it offers the tagged releases (latest: 1.0.8). The umbrella artifact is a single AAR that bundles core and all five detect modules, and it cannot be trimmed to individual modules; use Maven Central for that.
+JitPack builds from git tags, so it offers the tagged releases (latest: 1.0.10). Releases up to 1.0.10 use `com.github.Inforaam:MobShield-Android`; later releases use `com.github.nandee-ai:MobShield-Android`. The umbrella artifact is a single AAR that bundles core and all five detect modules, and it cannot be trimmed to individual modules; use Maven Central for that.
 
 ## Quick start
 

@@ -6,7 +6,7 @@ The latest tagged release is supported. Security fixes are made on `main` and re
 
 | Version | Supported          |
 | ------- | ------------------ |
-| Latest release (see [Releases](https://github.com/Inforaam/MobShield-Android/releases)) | :white_check_mark: |
+| Latest release (see [Releases](https://github.com/nandee-ai/MobShield-Android/releases)) | :white_check_mark: |
 | Older releases | :x: |
 
 ## Reporting a vulnerability
@@ -14,7 +14,7 @@ The latest tagged release is supported. Security fixes are made on `main` and re
 **Please do not open public GitHub issues for security vulnerabilities.**
 
 Use GitHub's private reporting: go to the repository's **Security** tab and choose
-[**Report a vulnerability**](https://github.com/Inforaam/MobShield-Android/security/advisories/new).
+[**Report a vulnerability**](https://github.com/nandee-ai/MobShield-Android/security/advisories/new).
 
 Include:
 

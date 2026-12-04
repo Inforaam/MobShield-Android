@@ -112,7 +112,7 @@ extensions.configure<MavenPublishBaseExtension> {
         name.set("MobShield Gradle Personalize Plugin")
         description.set("Per-build MobShield native personalization for Android applications")
         inceptionYear.set("2025")
-        url.set("https://github.com/mobshield/mobshield")
+        url.set("https://github.com/nandee-ai/MobShield-Android")
         licenses {
             license {
                 name.set("Apache License, Version 2.0")
@@ -122,15 +122,16 @@ extensions.configure<MavenPublishBaseExtension> {
         }
         developers {
             developer {
-                id.set("mobshield")
+                id.set("nandee-ai")
                 name.set("MobShield Contributors")
-                email.set("security@mobshield.dev")
+                email.set("krutik.poojara@gmail.com")
+                url.set("https://github.com/nandee-ai")
             }
         }
         scm {
-            connection.set("scm:git:git://github.com/mobshield/mobshield.git")
-            developerConnection.set("scm:git:ssh://git@github.com/mobshield/mobshield.git")
-            url.set("https://github.com/mobshield/mobshield/tree/main")
+            connection.set("scm:git:git://github.com/nandee-ai/MobShield-Android.git")
+            developerConnection.set("scm:git:ssh://git@github.com/nandee-ai/MobShield-Android.git")
+            url.set("https://github.com/nandee-ai/MobShield-Android/tree/main")
         }
     }
     publishToMavenCentral(automaticRelease = true)
