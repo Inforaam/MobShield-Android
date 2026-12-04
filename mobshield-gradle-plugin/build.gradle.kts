@@ -124,6 +124,7 @@ extensions.configure<MavenPublishBaseExtension> {
             developer {
                 id.set("nandee-ai")
                 name.set("MobShield Contributors")
+                email.set("krutik.poojara@gmail.com")
                 url.set("https://github.com/nandee-ai")
             }
         }
